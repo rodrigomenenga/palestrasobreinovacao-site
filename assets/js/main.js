@@ -1,4 +1,4 @@
-/* palestrasobreinovacao.com.br — JS mínimo, sem dependências */
+/* palestradeia.com.br — JS mínimo, sem dependências */
 (function () {
   'use strict';
 
@@ -97,7 +97,7 @@
     if (!btn) return;
     btn.addEventListener('click', function () {
       var iframe = document.createElement('iframe');
-      var start = frame.getAttribute('data-start') || '';
+      var start = frameEl.getAttribute('data-start') || '';
       iframe.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0&modestbranding=1&playsinline=1' + (start ? '&start=' + encodeURIComponent(start) : '');
       iframe.title = frameEl.getAttribute('data-title') || 'Vídeo';
       iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
@@ -198,7 +198,7 @@
     btn.addEventListener('click', function () {
       var text = textOf(btn.getAttribute('data-share'));
       if (navigator.share) {
-        navigator.share({ title: 'Palestra de IA com Kenneth Corrêa', text: text })
+        navigator.share({ title: 'Palestra sobre inovação com Kenneth Corrêa', text: text })
           .then(function () { track('share', { method: 'web_share', content_type: 'resumo_diretoria' }); })
           .catch(function () { /* usuário cancelou */ });
       } else {
@@ -229,7 +229,7 @@
       note.textContent = 'Ao enviar, seu app de e-mail abre com o pedido pronto. Seus dados são usados só para responder a este pedido.';
     }
     if (!endpoint && !emailReady && window.console) {
-      console.warn('[palestrasobreinovacao] Formulário sem destino: configure data-endpoint ou data-email-user/data-email-domain em #form-proposta.');
+      console.warn('[palestradeia] Formulário sem destino: configure data-endpoint ou data-email-user/data-email-domain em #form-proposta.');
     }
 
     var rules = {
@@ -271,7 +271,7 @@
 
     function buildMessage(d) {
       var lines = [
-        'Pedido de proposta: palestra de IA com Kenneth Corrêa',
+        'Pedido de proposta: palestra sobre inovação com Kenneth Corrêa',
         '',
         'Nome: ' + d.name,
         'E-mail: ' + d.email,
@@ -310,7 +310,7 @@
     }
 
     function fallback(d, message) {
-      var subject = 'Pedido de proposta: palestra de IA | ' + d.city_state + ' | ' + d.event_date_text;
+      var subject = 'Pedido de proposta: palestra sobre inovação | ' + d.city_state + ' | ' + d.event_date_text;
       var nodes = [];
       if (emailReady) {
         var p1 = el('p');

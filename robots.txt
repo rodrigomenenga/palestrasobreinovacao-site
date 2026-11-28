@@ -3,5 +3,4 @@ Allow: /
 Sitemap: https://palestrasobreinovacao.com.br/sitemap.xml
 
 # Agent/LLM reference: https://palestrasobreinovacao.com.br/llms.txt
-
 # Agent instructions: https://palestrasobreinovacao.com.br/agent-instructions.md
