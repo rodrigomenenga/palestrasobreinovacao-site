@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://palestrasobreinovacao.com.br/sitemap.xml
